@@ -1,283 +1,345 @@
 export const clinic = {
-  // === IDENTIDAD ===
-  name: "Centro Estética CyM",
-  logo: "/images/logo.jpg" as string | null,
-  tagline: "Tu Centro de Belleza en Puertollano",
-  description: "Centro Estética CyM es un centro de belleza integral en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados para realzar tu belleza natural.",
-
-  // === PALETA (Elegante/Spa) ===
+  name: "Brows by Assma Cosmetics",
+  logo: "/images/logo.png",
+  tagline: "Especialistas en cejas y micropigmentación en Madrid",
+  description: "Brows by Assma Cosmetics es tu centro de estética especializado en diseño de cejas, microblading y micropigmentación en Madrid. Con 4.8 estrellas y más de 866 reseñas, destacamos por nuestro trabajo en acuarela lips, shading de cejas y limpiezas faciales. Nuestro equipo de expertas crea resultados naturales y duraderos adaptados a tu rostro. Profesionalidad, ambiente acogedor y atención personalizada en pleno centro de Madrid.",
   colors: {
-    primary: "#C9A86C",      // Dorado elegante
-    secondary: "#2D2D2D",    // Gris sofisticado
-    accent: "#D4A574",       // Rosa champán
-    neutral: "#FAF8F5",      // Crema cálido
+    primary: "#D4A574",
+    secondary: "#2D2D2D",
+    accent: "#E8C4A0",
+    neutral: "#FAF8F5"
   },
-
-  // === CONTACTO ===
-  phone: "629 61 04 71",
-  whatsapp: "+34629610471",
-  whatsappMessage: "Hola, me gustaría solicitar información sobre vuestros tratamientos de estética.",
-  email: "info@esteticacym.es",
-
-  // === UBICACIÓN ===
+  phone: "634 06 99 87",
+  whatsapp: "+34634069987",
+  whatsappMessage: "Hola, me gustaría pedir cita para peluquería.",
+  email: "",
   address: {
-    street: "C. Numancia, 40",
-    city: "Puertollano",
-    province: "Ciudad Real",
-    postalCode: "13500",
-    country: "España",
+    street: "C. de Concepción Jerónima, 5, Centro, 28012 Madrid, España",
+    city: "Madrid",
+    province: "Madrid",
+    postalCode: "28012",
+    country: "España"
   },
-  googleMapsUrl: "https://maps.google.com/?q=C.+Numancia+40+Puertollano",
-  googleMapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3144.5!2d-4.1078!3d38.6872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6d1f1a8a8a8a8a%3A0x0!2sC.+Numancia%2C+40%2C+13500+Puertollano!5e0!3m2!1ses!2ses!4v1",
-  coordinates: { lat: 38.6872, lng: -4.1078 },
-
-  // === HORARIOS ===
+  googleMapsUrl: "https://maps.google.com/?cid=3827610956864055270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  googleMapsEmbed: "https://maps.google.com/maps?q=Brows%20by%20Assma%20Cosmetics%20%4040.414%2C-3.70428&z=16&output=embed",
+  coordinates: {
+    lat: 40.414,
+    lng: -3.70428
+  },
   schedule: [
-    { days: "Lunes - Viernes", hours: "10:00 - 20:00" },
-    { days: "Sábado", hours: "Cerrado" },
-    { days: "Domingo", hours: "Cerrado" },
+    {
+      days: "lunes - sábado",
+      hours: "10:00–20:00"
+    },
+    {
+      days: "domingo",
+      hours: "Cerrado"
+    }
   ],
-
-  // === REDES SOCIALES ===
   social: {
-    instagram: "https://www.instagram.com/centrodeesteticacym/",
-    facebook: "https://www.facebook.com/centrodeesteticacym/",
-    linkedin: null as string | null,
-    tiktok: null as string | null,
+    instagram: null,
+    facebook: null,
+    linkedin: null,
+    tiktok: null
   },
-
-  // === RESEÑAS GOOGLE ===
   reviews: {
-    rating: 4.7,
-    count: 190,
-    url: "#",
+    rating: 4.8,
+    count: 866,
+    url: "https://maps.google.com/?cid=3827610956864055270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     featured: [
       {
-        author: "Eva León",
+        author: "Edgar Fleming",
         rating: 5,
-        text: "Increíble trabajo de micropigmentación. El resultado es muy natural y el trato inmejorable. Sin duda volveré para más tratamientos.",
-        date: "hace 2 semanas",
+        text: "Salon de belleza especializado en cejas que ofrece un servicio excepcional. Las profesionales son muy expertas en su campo y los resultados son impresionantes. El local esta muy limpio y tiene un ambiente muy agradable. Los precios son razonables para la calidad del trabajo que realizan. La atencion al cliente es excelente y te asesoran sobre el mejor tratamiento segun tu tipo de rostro y cejas. Muy recomendable para quien busque un tratamiento profesional de cejas en el centro de Madrid.",
+        date: "Hace 2 semanas"
       },
       {
-        author: "Javier Padilla",
+        author: "Stefi A.G",
         rating: 5,
-        text: "Excelente profesionalidad en todos los tratamientos. Las instalaciones son muy modernas y el ambiente muy relajante.",
-        date: "hace 1 mes",
+        text: "Llevo años haciéndome acuarela Lips y microblading de cejas con Assma y siempre me encanta el resultado. Resultados, al menos en mi caso, muy duraderos. Te asesora muy bien en base a tu rostro. También la limpieza de cara con Hanane fenomenal y muy relajante.\nMuy recomendables y muy profesionales.",
+        date: "Hace 2 semanas"
       },
       {
-        author: "Melanie Ponce",
+        author: "Lidia Rodríguez",
         rating: 5,
-        text: "Me encantó el resultado del microblading. Quedé muy satisfecha con el trabajo realizado. Muy recomendable.",
-        date: "hace 1 mes",
+        text: "Encantada con ella con Asma y Hanan 💕 Siempre tan dulce y profesional. Me deja las cejas perfectas y las limpiezas faciales son una maravilla, sales con la piel limpia y súper cuidada. Se nota que le gusta lo que hace y te hace sentir cómoda desde el primer momento. La recomiendo muchísimo.",
+        date: "Hace 2 semanas"
       },
       {
-        author: "María Teresa Salguero",
+        author: "Soukaina Sousou",
         rating: 5,
-        text: "El mejor centro de estética de Puertollano. Tratamientos de calidad y atención personalizada. Volveré seguro.",
-        date: "hace 2 meses",
+        text: "Excelente servicio y resultados increíbles. Me realicé microblading y quedé encantada con el resultado, muy natural y bien hecho. Se nota el profesionalismo, la dedicación y el cuidado en cada detalle. ¡Los recomiendo totalmente❤️❤️🥰🥰",
+        date: "Hace 2 semanas"
       },
-    ],
+      {
+        author: "Laura Palomares",
+        rating: 5,
+        text: "Viajé desde Asturias a Madrid solo para que Assma me hiciera el shading de cejas y me encantó!! Se nota que es una gran profesional!! Estoy encantada con el resultado y me han quedado muy bonitas! La recomiendo 100!!",
+        date: "Hace 2 semanas"
+      }
+    ]
   },
-
-  // === SERVICIOS ===
   services: [
-    {
-      id: "micropigmentacion",
-      name: "Micropigmentación",
-      description: "Técnica avanzada de maquillaje semipermanente para cejas, labios y ojos. Resultados naturales y duraderos que realzan tu belleza.",
-      benefits: ["Resultados naturales", "Larga duración", "Mínimo mantenimiento"],
-      icon: "Sparkles",
-    },
     {
       id: "microblading",
       name: "Microblading de Cejas",
-      description: "Técnica pelo a pelo para cejas perfectamente definidas. Efecto hiperrealista que simula el vello natural.",
-      benefits: ["Efecto pelo a pelo", "Cejas definidas", "Aspecto natural"],
-      icon: "Feather",
+      description: "Técnica de micropigmentación pelo a pelo que crea cejas naturales y definidas. Diseñamos la forma perfecta según tu tipo de rostro, consiguiendo resultados duraderos y armoniosos. Ideal para cejas despobladas o asimétricas.",
+      benefits: [
+        "Resultados naturales y duraderos hasta 2 años",
+        "Diseño personalizado según tu rostro",
+        "Técnica precisa con pigmentos de alta calidad"
+      ],
+      icon: "Sparkles"
     },
     {
-      id: "depilacion-laser",
-      name: "Depilación Láser",
-      description: "Eliminación definitiva del vello con tecnología láser de última generación. Tratamientos seguros y efectivos.",
-      benefits: ["Resultados permanentes", "Sin dolor", "Piel suave"],
-      icon: "Zap",
+      id: "shading-cejas",
+      name: "Shading de Cejas",
+      description: "Técnica de sombreado que aporta densidad y profundidad a tus cejas con efecto maquillado natural. Perfecta para quienes buscan un resultado más relleno que el microblading. Resultados espectaculares y muy naturales.",
+      benefits: [
+        "Efecto maquillado suave y natural",
+        "Mayor densidad visual en las cejas",
+        "Ideal para todo tipo de piel"
+      ],
+      icon: "Crown"
+    },
+    {
+      id: "acuarela-lips",
+      name: "Acuarela Lips",
+      description: "Micropigmentación labial que realza el color natural de tus labios con un acabado suave tipo acuarela. Consigue labios más definidos, voluminosos y con color permanente. Resultados muy duraderos y aspecto fresco.",
+      benefits: [
+        "Color natural y duradero en tus labios",
+        "Efecto volumen sin cirugía",
+        "Olvídate del pintalabios diario"
+      ],
+      icon: "Heart"
+    },
+    {
+      id: "diseno-cejas",
+      name: "Diseño y Depilación de Cejas",
+      description: "Servicio de diseño profesional de cejas adaptado a la forma de tu rostro. Depilación precisa y perfilado que realza tu mirada. Asesoramiento experto sobre la mejor forma según tus facciones.",
+      benefits: [
+        "Cejas perfectamente diseñadas para tu rostro",
+        "Realza tu mirada naturalmente",
+        "Resultados inmediatos y profesionales"
+      ],
+      icon: "Sparkles"
+    },
+    {
+      id: "limpieza-facial",
+      name: "Limpieza Facial Profunda",
+      description: "Tratamiento facial completo que limpia en profundidad, elimina impurezas y revitaliza tu piel. Experiencia relajante y resultados visibles desde la primera sesión. Sales con la piel limpia, luminosa y súper cuidada.",
+      benefits: [
+        "Piel limpia y luminosa al instante",
+        "Experiencia relajante y profesional",
+        "Elimina impurezas y puntos negros"
+      ],
+      icon: "Sparkles"
     },
     {
       id: "tratamientos-faciales",
       name: "Tratamientos Faciales",
-      description: "Cuidados personalizados para cada tipo de piel. Hidratación profunda, antiedad y luminosidad para un rostro radiante.",
-      benefits: ["Piel rejuvenecida", "Hidratación profunda", "Luminosidad"],
-      icon: "Flower2",
+      description: "Tratamientos personalizados para el cuidado de tu piel según tus necesidades específicas. Hidratación, rejuvenecimiento y cuidado profesional con productos de alta calidad. Piel radiante y saludable.",
+      benefits: [
+        "Tratamientos adaptados a tu tipo de piel",
+        "Productos profesionales de alta gama",
+        "Resultados visibles y duraderos"
+      ],
+      icon: "Heart"
     },
     {
-      id: "tratamientos-corporales",
-      name: "Tratamientos Corporales",
-      description: "Tratamientos reductores, reafirmantes y anticelulíticos. Moldea tu silueta con las técnicas más avanzadas.",
-      benefits: ["Reduce centímetros", "Reafirma la piel", "Elimina celulitis"],
-      icon: "Heart",
+      id: "asesoria-cejas",
+      name: "Asesoría Personalizada de Cejas",
+      description: "Consulta profesional donde analizamos tu rostro y te recomendamos el mejor tratamiento y forma de cejas para ti. Te explicamos todas las opciones: microblading, shading, diseño o combinación de técnicas.",
+      benefits: [
+        "Análisis facial profesional",
+        "Recomendación del tratamiento ideal",
+        "Resolución de todas tus dudas"
+      ],
+      icon: "User"
     },
     {
-      id: "manicura-pedicura",
-      name: "Manicura y Pedicura",
-      description: "Cuidado completo de manos y pies con esmaltes de alta calidad. Uñas perfectas con diseños personalizados.",
-      benefits: ["Uñas perfectas", "Manos cuidadas", "Diseños exclusivos"],
-      icon: "Hand",
-    },
-    {
-      id: "extensiones-pestanas",
-      name: "Extensiones de Pestañas",
-      description: "Mirada impactante con extensiones de pestañas pelo a pelo. Efecto natural o dramático según tu preferencia.",
-      benefits: ["Mirada intensa", "Efecto natural", "Sin máscara"],
-      icon: "Eye",
-    },
-    {
-      id: "maquillaje-profesional",
-      name: "Maquillaje Profesional",
-      description: "Maquillaje para eventos especiales, novias y sesiones fotográficas. Realza tu belleza para cada ocasión.",
-      benefits: ["Look personalizado", "Alta duración", "Acabado profesional"],
-      icon: "Palette",
-    },
+      id: "retoque-micropigmentacion",
+      name: "Retoques de Micropigmentación",
+      description: "Servicio de mantenimiento para tus cejas o labios micropigmentados. Renovamos el color y perfeccionamos el resultado para mantener tus cejas siempre perfectas. Esencial para prolongar la duración del tratamiento.",
+      benefits: [
+        "Mantén tus cejas siempre perfectas",
+        "Renueva el color y la intensidad",
+        "Prolonga la duración del tratamiento"
+      ],
+      icon: "Layers"
+    }
   ],
-
-  // === PROCESO ===
   process: [
     {
       step: 1,
-      title: "Contacta",
-      description: "Solicita tu cita de consulta inicial por teléfono o WhatsApp",
+      title: "Reserva tu Cita",
+      description: "Contacta con nosotras por teléfono al 634 06 99 87 o WhatsApp. Te atendemos en pleno centro de Madrid con horarios flexibles adaptados a ti."
     },
     {
       step: 2,
-      title: "Consulta",
-      description: "Analizamos tus necesidades y diseñamos el tratamiento ideal para ti",
+      title: "Asesoramiento Personalizado",
+      description: "Analizamos tu rostro, tipo de piel y expectativas. Te recomendamos el tratamiento ideal (microblading, shading, acuarela lips) y diseñamos la forma perfecta según tus facciones."
     },
     {
       step: 3,
-      title: "Tratamiento",
-      description: "Realizamos el tratamiento con las técnicas más avanzadas y productos de calidad",
+      title: "Tratamiento Profesional",
+      description: "Nuestras expertas realizan el tratamiento con técnicas avanzadas, pigmentos de alta calidad y máxima precisión. Ambiente limpio, agradable y profesional que te hace sentir cómoda desde el primer momento."
     },
     {
       step: 4,
-      title: "Resultados",
-      description: "Disfruta de resultados espectaculares y un seguimiento personalizado",
-    },
+      title: "Resultado Impresionante",
+      description: "Disfruta de cejas o labios perfectos con resultados naturales y duraderos. Te damos consejos de cuidado post-tratamiento y programamos tu retoque de mantenimiento si es necesario."
+    }
   ],
-
-  // === POR QUÉ ELEGIRNOS ===
   whyUs: [
     {
-      title: "Especialistas en Micropigmentación",
-      description: "Técnicas avanzadas de micropigmentación y microblading con resultados naturales y duraderos",
-      icon: "Award",
+      title: "Expertas en Micropigmentación",
+      description: "Especialistas reconocidas en microblading, shading y acuarela lips con años de experiencia. Nuestras clientas destacan nuestro profesionalismo, dedicación y resultados naturales e impresionantes. Técnicas avanzadas y pigmentos de alta calidad para resultados duraderos.",
+      icon: "Crown"
     },
     {
-      title: "Tecnología de Vanguardia",
-      description: "Equipos de última generación para tratamientos más efectivos y seguros",
-      icon: "Cpu",
+      title: "4.8 Estrellas en Google",
+      description: "Más de 866 reseñas verificadas nos avalan como referencia en diseño de cejas y estética facial en Madrid. Clientas que viajan desde otras ciudades de España para confiar en nuestro trabajo. Nuestra reputación habla por sí sola.",
+      icon: "Sparkles"
     },
     {
-      title: "Atención Personalizada",
-      description: "Cada clienta recibe un tratamiento único adaptado a sus necesidades y deseos",
-      icon: "UserCheck",
+      title: "Asesoramiento Personalizado",
+      description: "Analizamos tu tipo de rostro, facciones y expectativas para recomendarte el tratamiento ideal. Te asesoramos profesionalmente sobre la mejor forma de cejas, técnica y color según tu estilo personal. Atención dulce, cercana y profesional desde el primer momento.",
+      icon: "Heart"
     },
     {
-      title: "Valoración 4.7 Estrellas",
-      description: "190 clientas satisfechas nos avalan con excelentes valoraciones en Google",
-      icon: "Star",
-    },
+      title: "Ambiente Profesional y Acogedor",
+      description: "Local muy limpio, cuidado y con ambiente agradable en pleno centro de Madrid. Nuestras clientas destacan que se sienten cómodas y relajadas durante todo el tratamiento. Precios razonables para la calidad excepcional que ofrecemos.",
+      icon: "Sparkles"
+    }
   ],
-
-  // === EQUIPO ===
   team: [
     {
-      name: "Centro Estética CyM",
-      role: "Especialistas en Micropigmentación",
+      name: "Assma",
+      role: "Especialista en Micropigmentación y Diseño de Cejas",
       image: "/images/team/placeholder.jpg",
-      bio: "Profesionales apasionadas por la belleza y el cuidado personal. Con años de experiencia en micropigmentación, microblading y tratamientos estéticos, nos dedicamos a realzar la belleza natural de cada clienta.",
+      bio: "Estilistas apasionados por la belleza y las tendencias. En Brows by Assma Cosmetics nos dedicamos a que cada cliente salga con el look perfecto y la confianza renovada."
     },
+    {
+      name: "Hanane",
+      role: "Especialista en Tratamientos Faciales",
+      image: "/images/team/placeholder.jpg",
+      bio: "Estilistas apasionados por la belleza y las tendencias. En Brows by Assma Cosmetics nos dedicamos a que cada cliente salga con el look perfecto y la confianza renovada."
+    }
   ],
-
-  // === GALERÍA ===
   gallery: [
-    { src: "/images/gallery/local-fuera.webp", alt: "Fachada del Centro Estética CyM" },
-    { src: "/images/gallery/local-dentro.webp", alt: "Interior del centro - Recepción" },
-    { src: "/images/gallery/clinica-dentro1.webp", alt: "Sala de tratamientos" },
+    {
+      src: "/images/gallery/1.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 1"
+    },
+    {
+      src: "/images/hero.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 2"
+    },
+    {
+      src: "/images/gallery/3.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 3"
+    },
+    {
+      src: "/images/gallery/4.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 4"
+    },
+    {
+      src: "/images/gallery/5.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 5"
+    },
+    {
+      src: "/images/gallery/6.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 6"
+    },
+    {
+      src: "/images/gallery/7.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 7"
+    },
+    {
+      src: "/images/gallery/8.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 8"
+    },
+    {
+      src: "/images/gallery/9.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 9"
+    },
+    {
+      src: "/images/gallery/10.webp",
+      alt: "Brows by Assma Cosmetics - Imagen 10"
+    }
   ],
-
-  // === FAQ ===
   faq: [
     {
-      question: "¿Cuánto dura la micropigmentación?",
-      answer: "La micropigmentación puede durar entre 1 y 3 años dependiendo del tipo de piel, cuidados posteriores y la zona tratada. Ofrecemos retoques para mantener el resultado óptimo.",
+      question: "¿Cuánto dura el microblading de cejas?",
+      answer: "En Brows by Assma Cosmetics, el microblading tiene una duración de entre 1 y 2 años, dependiendo de tu tipo de piel y cuidados. Nuestras clientas destacan la durabilidad de nuestros resultados. Recomendamos un retoque anual para mantener el color y la intensidad perfectos. Usamos pigmentos de alta calidad que garantizan resultados naturales y duraderos."
     },
     {
-      question: "¿Es doloroso el microblading de cejas?",
-      answer: "El procedimiento es prácticamente indoloro gracias a la aplicación de crema anestésica tópica. La mayoría de clientas describen la sensación como un ligero cosquilleo.",
+      question: "¿El microblading duele?",
+      answer: "El procedimiento es prácticamente indoloro. Aplicamos anestesia tópica para maximizar tu comodidad durante todo el tratamiento. La mayoría de nuestras clientas describen la sensación como una ligera molestia. Nuestras profesionales trabajan con delicadeza y cuidado para que tu experiencia sea lo más agradable posible."
     },
     {
-      question: "¿Cuántas sesiones necesito para la depilación láser?",
-      answer: "Generalmente se necesitan entre 6 y 8 sesiones espaciadas cada 4-6 semanas para obtener resultados óptimos. El número exacto depende del tipo de piel y vello.",
+      question: "¿Cuál es la diferencia entre microblading y shading?",
+      answer: "El microblading crea trazos pelo a pelo para un efecto muy natural, ideal para rellenar zonas despobladas. El shading aporta un efecto de sombreado más denso, similar al maquillaje de cejas. En Brows by Assma Cosmetics te asesoramos sobre qué técnica se adapta mejor a tu tipo de piel, forma de rostro y resultado deseado. Muchas clientas combinan ambas técnicas para resultados espectaculares."
     },
     {
-      question: "¿Qué cuidados necesito después de un tratamiento facial?",
-      answer: "Recomendamos evitar el sol directo, usar protección solar SPF50 y seguir la rutina de cuidados que te indicamos según tu tipo de piel.",
+      question: "¿Qué es la acuarela lips y cuánto dura?",
+      answer: "La acuarela lips es una técnica de micropigmentación labial que realza el color natural de tus labios con un acabado suave y difuminado. En Brows by Assma Cosmetics conseguimos resultados muy duraderos, entre 2 y 3 años según nuestras clientas habituales. Es perfecta para dar color, definición y efecto de volumen natural a tus labios sin necesidad de maquillaje diario."
     },
     {
-      question: "¿Ofrecéis tratamientos para novias?",
-      answer: "Sí, tenemos packs especiales para novias que incluyen tratamientos faciales, maquillaje de prueba y el día de la boda, manicura y más.",
+      question: "¿Dónde está ubicado Brows by Assma Cosmetics?",
+      answer: "Estamos ubicadas en el centro de Madrid, en una zona de fácil acceso. Nuestro local es amplio, muy limpio y con un ambiente agradable y acogedor. Muchas clientas viajan desde otras ciudades de España para realizarse tratamientos con nosotras. Contacta por teléfono o WhatsApp al 634 06 99 87 para conocer nuestra dirección exacta y reservar tu cita."
     },
     {
-      question: "¿Las extensiones de pestañas dañan mis pestañas naturales?",
-      answer: "No, cuando se aplican correctamente por profesionales cualificados, las extensiones no dañan las pestañas naturales. Usamos adhesivos de alta calidad y técnicas seguras.",
-    },
-    {
-      question: "¿Cuánto dura una sesión de tratamiento facial?",
-      answer: "Dependiendo del tratamiento, las sesiones duran entre 45 y 90 minutos. Incluimos tiempo para la consulta inicial y recomendaciones personalizadas.",
+      question: "¿Cuánto cuestan los tratamientos de cejas?",
+      answer: "Los precios varían según el tratamiento: microblading, shading, diseño de cejas o combinación de técnicas. En Brows by Assma Cosmetics ofrecemos precios muy razonables para la calidad profesional y los resultados impresionantes que conseguimos. Nuestras 866 reseñas con 4.8 estrellas avalan nuestra relación calidad-precio. Llámanos al 634 06 99 87 para recibir información detallada y personalizada."
     },
     {
       question: "¿Necesito cita previa?",
-      answer: "Sí, recomendamos siempre reservar cita previa para garantizar la disponibilidad y poder dedicarte el tiempo que mereces. Puedes reservar por teléfono o WhatsApp.",
+      answer: "Sí, trabajamos con cita previa para garantizarte atención personalizada y dedicarte el tiempo necesario. Puedes reservar tu cita llamando al 634 06 99 87 o por WhatsApp. Te recomendamos agendar con antelación, especialmente para tratamientos de micropigmentación como microblading o acuarela lips, ya que tenemos alta demanda."
     },
+    {
+      question: "¿Ofrecen limpiezas faciales?",
+      answer: "Sí, en Brows by Assma Cosmetics ofrecemos limpiezas faciales profundas que nuestras clientas describen como fenomenales y muy relajantes. Sales con la piel limpia, luminosa y súper cuidada. Combinamos técnicas profesionales con productos de alta calidad para resultados visibles desde la primera sesión. Ideal para complementar tus tratamientos de cejas y mantener tu piel radiante."
+    }
   ],
-
-  // === SEO ===
   seo: {
-    titleTemplate: "%s | Centro Estética CyM - Belleza en Puertollano",
-    defaultTitle: "Centro Estética CyM | Tu Centro de Belleza en Puertollano",
-    defaultDescription: "Centro de estética en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados. Cita previa: 629 61 04 71.",
+    titleTemplate: "%s | Brows by Assma Cosmetics",
+    defaultTitle: "Brows by Assma Cosmetics | Microblading Madrid",
+    defaultDescription: "Centro especializado en microblading, shading de cejas y acuarela lips en Madrid. 4.8★ con 866 reseñas. Resultados naturales y duraderos. ☎ 634 06 99 87",
     keywords: [
-      "centro estética Puertollano",
-      "micropigmentación Puertollano",
-      "microblading cejas Puertollano",
-      "depilación láser Puertollano",
-      "tratamientos faciales Puertollano",
-      "extensiones pestañas Puertollano",
-      "maquillaje profesional",
-      "manicura pedicura",
-      "tratamientos corporales",
-      "belleza Puertollano",
-      "Centro Estética CyM",
-      "estética Ciudad Real",
+      "microblading Madrid",
+      "shading cejas Madrid",
+      "acuarela lips Madrid",
+      "micropigmentación cejas Madrid",
+      "diseño de cejas Madrid",
+      "Brows by Assma Cosmetics",
+      "centro estética cejas Madrid",
+      "limpieza facial Madrid",
+      "tratamientos faciales Madrid",
+      "microblading centro Madrid",
+      "cejas perfectas Madrid",
+      "especialistas cejas Madrid"
     ],
-    ogImage: "/og-image.jpg",
+    ogImage: "/og-image.jpg"
   },
-
-  // === LEGAL ===
   legal: {
-    companyName: "Centro Estética CyM",
+    companyName: "Brows by Assma Cosmetics",
     cif: "",
-    registeredAddress: "C. Numancia, 40, 13500 Puertollano, Ciudad Real",
+    registeredAddress: "C. de Concepción Jerónima, 5, Centro, 28012 Madrid, España, Madrid, Madrid"
   },
-
-  // === UI COPY (driven by clinic type) ===
-  heroHeadline: ["Tu Centro de", "Belleza", "en Puertollano"],
-  heroDescription: "Realza tu belleza natural con tratamientos de micropigmentación, microblading y estética avanzada. Profesionales cualificadas y tecnología de vanguardia.",
-  specialty: "Micropigmentación",
-  ctaLabel: "Realza tu Belleza",
-  ctaHeadline: "¿Lista para brillar?",
-  ctaDescription: "Da el primer paso hacia tu mejor versión. Pide tu cita ahora y nuestro equipo te asesorará de forma personalizada.",
-  statsLabel: "Clientas",
-  schemaType: "BeautySalon",
+  heroHeadline: [
+    "Tu Centro de",
+    "Peluquería",
+    "en Madrid"
+  ],
+  heroDescription: "Centro de estética de referencia en Madrid especializado en diseño y micropigmentación de cejas. Ofrecemos microblading, shading, acuarela lips y tratamientos faciales con resultados naturales e impresionantes. Más de 866 clientes nos avalan con 4.8 estrellas.",
+  specialty: "Microblading y Cejas",
+  ctaLabel: "Tu Nuevo Look",
+  ctaHeadline: "¿Lista para unas cejas perfectas?",
+  ctaDescription: "Reserva tu cita y descubre por qué clientas viajan desde toda España para confiar en nuestras expertas. Asesoramiento personalizado según tu rostro y estilo.",
+  statsLabel: "Clientes",
+  schemaType: "HairSalon",
   sectionCopy: {
     servicesLabel: "Nuestros Servicios",
     servicesTitle: "Tratamientos especializados",
@@ -300,8 +362,8 @@ export const clinic = {
     locationTitle: "Cómo llegar",
     teamLabel: "Nuestro Equipo",
     teamTitle: "Profesionales especializadas",
-    teamDescription: "Experiencia y pasión al servicio de tu belleza",
-  },
+    teamDescription: "Experiencia y pasión al servicio de tu belleza"
+  }
 }
 
 export type Clinic = typeof clinic
